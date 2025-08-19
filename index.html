@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Interactive Dashboard</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="light">
+  <div class="dashboard">
+    <aside class="sidebar" id="sidebar">
+      <div class="logo">Dashboard</div>
+      <nav class="menu">
+        <a href="#">Home</a>
+        <a href="#">Analytics</a>
+        <a href="#">Users</a>
+        <a href="#">Settings</a>
+      </nav>
+      
+    </aside>
+    <main class="main-content">
+      <header class="topbar">
+        <button id="toggleSidebarMobile">☰</button>
+        <div class="search-bar">
+          <input type="text" id="searchInput" placeholder="Search users…"/>
+        </div>
+        <div class="top-icons">
+          <span>🔔</span>
+          <span>👤</span>
+          <button id="themeToggle">🌓</button>
+        </div>
+      </header>
+      <section class="cards">
+        <div class="card">Total Users<br><span>1,200</span></div>
+        <div class="card">Sales<br><span>$50K</span></div>
+        <div class="card">Revenue<br><span>$120K</span></div>
+        <div class="card">Active Projects<br><span>8</span></div>
+      </section>
+      <section class="charts">
+        <canvas id="myChart"></canvas>
+      </section>
+      <section class="table-section">
+        <table>
+          <thead>
+            <tr><th>Name</th><th>Email</th><th>Status</th></tr>
+          </thead>
+          <tbody id="userTable">
+            <tr><td>Alice</td><td>alice@mail.com</td><td>Active</td></tr>
+            <tr><td>Bob</td><td>bob@mail.com</td><td>Inactive</td></tr>
+            <tr><td>Charlie</td><td>charlie@mail.com</td><td>Active</td></tr>
+            <tr><td>Diana</td><td>diana@mail.com</td><td>Inactive</td></tr>
+            <tr><td>Eva</td><td>eva@mail.com</td><td>Active</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
